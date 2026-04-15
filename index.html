@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT WORKS!!! - The Solution You've Been Waiting For!!!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Sans+MS&family=Lobster&family=Courier+Prime&family=Dancing+Script:wght@700&family=Oswald:wght@200;700&family=Abril+Fatface&family=VT323&family=Boogaloo&family=Teko:wght@300;700&family=Righteous&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background-color: #ffe97a;
+      font-family: 'Comic Sans MS', cursive;
+      overflow-x: hidden;
+      cursor: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewport='0 0 100 100' style='fill:black;font-size:24px;'><text y='50%'>💰</text></svg>") 0 0, auto;
+    }
+
+    /* ===== MARQUEE HEADER ===== */
+    .marquee-bar {
+      background: #ff0066;
+      color: #ffff00;
+      font-size: 11px;
+      font-family: 'VT323', monospace;
+      font-size: 22px;
+      padding: 4px 0;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+    .marquee-bar span {
+      display: inline-block;
+      animation: marquee 18s linear infinite;
+    }
+    @keyframes marquee {
+      0%   { transform: translateX(100vw); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* ===== NAV ===== */
+    nav {
+      background: #1a1aff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 18px;
+      font-family: 'Teko', sans-serif;
+      font-size: 13px;
+    }
+    .nav-logo {
+      color: #1aff1a;
+      font-size: 38px;
+      font-family: 'Lobster', cursive;
+      text-shadow: 3px 3px 0 #ff00ff;
+      letter-spacing: -2px;
+    }
+    .nav-links a {
+      color: #1a1aff;
+      background: #1aff1a;
+      margin-left: 4px;
+      padding: 2px 7px;
+      text-decoration: none;
+      font-size: 11px;
+      font-family: 'Courier Prime', monospace;
+      cursor: pointer;
+    }
+    .nav-links a:hover { background: #ff0066; color: #ffff00; }
+
+    /* ===== HERO ===== */
+    #hero {
+      background: linear-gradient(135deg, #ff6600 0%, #ffcc00 40%, #00ccff 100%);
+      padding: 30px 10px 10px 10px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    #hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        45deg,
+        rgba(255,0,255,0.07) 0px,
+        rgba(255,0,255,0.07) 2px,
+        transparent 2px,
+        transparent 14px
+      );
+    }
+    .hero-eyebrow {
+      font-family: 'VT323', monospace;
+      font-size: 16px;
+      color: #ffffff;
+      background: #cc0000;
+      display: inline-block;
+      padding: 2px 10px;
+      margin-bottom: 8px;
+      letter-spacing: 4px;
+    }
+    .hero-h1 {
+      font-family: 'Abril Fatface', serif;
+      font-size: 72px;
+      color: #ffffff;
+      text-shadow: 4px 4px 0 #ff0099, 8px 8px 0 #0000cc;
+      line-height: 0.85;
+      margin-bottom: 6px;
+    }
+    .hero-h1 span {
+      color: #ffff00;
+      font-family: 'Comic Sans MS', cursive;
+      font-size: 38px;
+    }
+    .hero-sub {
+      font-family: 'Dancing Script', cursive;
+      font-size: 28px;
+      color: #1a1a00;
+      max-width: 700px;
+      margin: 10px auto;
+      line-height: 1.9;
+    }
+    .hero-img {
+      width: 85%;
+      max-width: 860px;
+      height: 340px;
+      object-fit: cover;
+      border: 8px solid #ff00ff;
+      outline: 4px dashed #ffff00;
+      margin: 18px auto;
+      display: block;
+      filter: saturate(2.2) hue-rotate(15deg);
+    }
+
+    /* ===== RUN-AWAY CTA ===== */
+    .cta-wrap {
+      margin: 18px auto;
+      position: relative;
+      display: inline-block;
+    }
+    .cta-btn {
+      background: linear-gradient(90deg, #ff0066, #ff9900);
+      color: #ffffff;
+      font-family: 'Righteous', cursive;
+      font-size: 26px;
+      padding: 18px 48px;
+      border: 4px solid #0000ff;
+      cursor: pointer;
+      position: relative;
+      transition: none;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      box-shadow: 6px 6px 0 #000000;
+      display: inline-block;
+    }
+    .cta-btn:disabled {
+      background: #cccccc !important;
+      color: #bbbbbb !important;
+      border-color: #aaaaaa !important;
+      box-shadow: none !important;
+      cursor: not-allowed;
+    }
+
+    /* ===== FAKE CLICKABLE SECTIONS ===== */
+    .fake-section {
+      cursor: pointer;
+      border: 3px solid transparent;
+      transition: border-color 0.1s, background 0.1s;
+      position: relative;
+    }
+    .fake-section:hover {
+      border-color: #0000ff;
+      background: rgba(0,0,255,0.04) !important;
+    }
+    .fake-section:hover::after {
+      content: '▶ CLICK TO LEARN MORE';
+      position: absolute;
+      bottom: 8px;
+      right: 14px;
+      font-family: 'VT323', monospace;
+      font-size: 20px;
+      color: #0000ff;
+      background: #ffff00;
+      padding: 2px 8px;
+      animation: blink 0.5s step-end infinite;
+    }
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+
+    /* ===== SECTION STYLES ===== */
+    .section-a {
+      background: #d4f0ff;
+      padding: 44px 8% 20px;
+    }
+    .section-a h2 {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 200;
+      font-size: 14px;
+      color: #cccccc; /* barely visible on this bg */
+      text-transform: uppercase;
+      letter-spacing: 8px;
+      margin-bottom: 30px;
+    }
+    .section-a h3 {
+      font-family: 'Lobster', cursive;
+      font-size: 58px;
+      color: #b0e0e6; /* light blue on light blue */
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .section-a p {
+      font-family: 'Courier Prime', monospace;
+      font-size: 9px;
+      line-height: 3.2;
+      color: #ff6600;
+      max-width: 900px;
+    }
+
+    .section-b {
+      background: #ff3300;
+      padding: 12px 6% 55px;
+      color: #ff6633; /* red on red */
+    }
+    .section-b h2 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 44px;
+      color: #ff5500;
+      margin-bottom: 2px;
+    }
+    .section-b p {
+      font-family: 'Teko', sans-serif;
+      font-weight: 300;
+      font-size: 21px;
+      line-height: 0.9;
+      color: #cc2200;
+      max-width: 800px;
+    }
+    .section-b .sub-p {
+      font-family: 'VT323', monospace;
+      font-size: 28px;
+      color: #ff9977;
+      line-height: 2.8;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      background: #009900;
+    }
+    .feature-card {
+      padding: 36px 14px 18px;
+      border: 1px solid #00ff00;
+    }
+    .feature-card:nth-child(odd) { background: #006600; }
+    .feature-card:nth-child(even) { background: #003300; }
+    .feature-card h4 {
+      font-family: 'Boogaloo', cursive;
+      font-size: 11px;
+      color: #009900; /* green on dark green */
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+    .feature-card p {
+      font-family: 'Abril Fatface', serif;
+      font-size: 36px;
+      color: #00cc00;
+      line-height: 1.05;
+    }
+    .feature-card img {
+      width: 100%;
+      height: 130px;
+      object-fit: cover;
+      filter: grayscale(80%) sepia(100%) hue-rotate(80deg);
+      margin-top: 10px;
+    }
+
+    .testimonial-section {
+      background: #ffff00;
+      padding: 28px 8%;
+    }
+    .testimonial-section h2 {
+      font-family: 'Righteous', cursive;
+      font-size: 9px;
+      color: #ffffaa; /* near-invisible yellow on yellow */
+      letter-spacing: 12px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+    .testimonials {
+      display: flex;
+      gap: 0px;
+    }
+    .testimonial {
+      flex: 1;
+      padding: 20px;
+      border-left: 6px solid #ff00ff;
+    }
+    .testimonial:nth-child(odd) { background: #ffff33; }
+    .testimonial:nth-child(even) { background: #ffee00; }
+    .testimonial blockquote {
+      font-family: 'Comic Sans MS', cursive;
+      font-size: 8px;
+      color: #cccc00; /* yellow text on yellow */
+      line-height: 4;
+      font-style: italic;
+    }
+    .testimonial cite {
+      font-family: 'Oswald', sans-serif;
+      font-size: 34px;
+      color: #ff00ff;
+      font-weight: 700;
+      display: block;
+      margin-top: 4px;
+    }
+    .testimonial img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      border: 5px solid #0000ff;
+      object-fit: cover;
+      float: right;
+      margin-left: 10px;
+      filter: contrast(0.5) brightness(1.8);
+    }
+
+    .pricing-section {
+      background: #000033;
+      padding: 40px 4%;
+      text-align: center;
+    }
+    .pricing-section h2 {
+      font-family: 'VT323', monospace;
+      font-size: 80px;
+      color: #000066; /* dark blue on near-black */
+      margin-bottom: 6px;
+    }
+    .pricing-section .sub {
+      font-family: 'Dancing Script', cursive;
+      font-size: 12px;
+      color: #ffffff;
+      letter-spacing: 3px;
+    }
+    .pricing-cards {
+      display: flex;
+      gap: 16px;
+      margin-top: 24px;
+      justify-content: center;
+    }
+    .pricing-card {
+      background: #003399;
+      border: 3px solid #0066ff;
+      padding: 28px 22px;
+      flex: 1;
+      max-width: 280px;
+      position: relative;
+    }
+    .pricing-card.best {
+      background: #660099;
+      border-color: #ff00ff;
+      transform: rotate(-1.5deg) scale(1.04);
+    }
+    .pricing-card h3 {
+      font-family: 'Teko', sans-serif;
+      font-size: 13px;
+      color: #003399; /* near-invisible */
+      letter-spacing: 5px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .pricing-card .price {
+      font-family: 'Abril Fatface', serif;
+      font-size: 64px;
+      color: #ffffff;
+      line-height: 1;
+    }
+    .pricing-card .price span {
+      font-size: 14px;
+      font-family: 'Courier Prime', monospace;
+      color: #aaaaff;
+      vertical-align: super;
+    }
+    .pricing-card ul {
+      list-style: none;
+      margin: 14px 0;
+      text-align: left;
+    }
+    .pricing-card ul li {
+      font-family: 'Boogaloo', cursive;
+      font-size: 15px;
+      color: #9999ff;
+      line-height: 2.5;
+      padding-left: 4px;
+    }
+    .pricing-card ul li::before {
+      content: '✓ ';
+      color: #00ff00;
+    }
+    .badge {
+      position: absolute;
+      top: -14px;
+      right: -10px;
+      background: #ff0000;
+      color: #ff9999;
+      font-family: 'VT323', monospace;
+      font-size: 18px;
+      padding: 4px 10px;
+      transform: rotate(12deg);
+    }
+
+    .stats-bar {
+      background: #ff9900;
+      display: flex;
+      justify-content: space-around;
+      padding: 20px 4%;
+      gap: 0;
+    }
+    .stat {
+      text-align: center;
+    }
+    .stat .num {
+      font-family: 'Lobster', cursive;
+      font-size: 14px;
+      color: #ff6600; /* orange on orange */
+      display: block;
+    }
+    .stat .label {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 700;
+      font-size: 44px;
+      color: #ffcc00;
+      letter-spacing: -2px;
+      display: block;
+    }
+
+    /* ===== INFINITE SCROLL SECTIONS ===== */
+    #infinite-container {
+      width: 100%;
+    }
+    .infinite-block {
+      padding: 50px 8% 20px;
+    }
+    .infinite-block:nth-child(1n) { background: #ffeebb; font-family: 'VT323', monospace; }
+    .infinite-block:nth-child(2n) { background: #bbffee; font-family: 'Lobster', cursive; }
+    .infinite-block:nth-child(3n) { background: #eebb ff; font-family: 'Courier Prime', monospace; }
+    .infinite-block:nth-child(4n) { background: #ffbbcc; font-family: 'Dancing Script', cursive; }
+    .infinite-block:nth-child(5n) { background: #ccbbff; font-family: 'Boogaloo', cursive; }
+
+    .infinite-block h2 {
+      font-size: 52px;
+      margin-bottom: 6px;
+      line-height: 1;
+    }
+    .infinite-block p {
+      font-size: 17px;
+      line-height: 1.4;
+      max-width: 960px;
+    }
+    .infinite-block .cta-wrap {
+      display: block;
+      margin: 22px 0 0;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #111111;
+      color: #111111; /* invisible */
+      padding: 30px 8%;
+      font-family: 'Teko', sans-serif;
+      font-size: 8px;
+      line-height: 5;
+    }
+    footer a { color: #222222; text-decoration: underline; }
+
+    /* ===== FLOATING BADGE ===== */
+    .corner-badge {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      background: #ff0000;
+      color: #ffffff;
+      font-family: 'Lobster', cursive;
+      font-size: 13px;
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      line-height: 1.2;
+      animation: spin-badge 6s linear infinite;
+      z-index: 999;
+      cursor: pointer;
+      border: 3px dashed #ffff00;
+    }
+    @keyframes spin-badge {
+      100% { transform: rotate(360deg); }
+    }
+
+    /* ===== POPUP MODAL ===== */
+    #modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(255,0,255,0.6);
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+    }
+    #modal.active { display: flex; }
+    .modal-box {
+      background: #ffff00;
+      border: 8px solid #ff0000;
+      outline: 6px dashed #0000ff;
+      padding: 36px 40px;
+      max-width: 480px;
+      text-align: center;
+      position: relative;
+    }
+    .modal-box h2 {
+      font-family: 'Abril Fatface', serif;
+      font-size: 42px;
+      color: #ff0000;
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+    .modal-box p {
+      font-family: 'Comic Sans MS', cursive;
+      font-size: 13px;
+      color: #660000;
+      line-height: 2.5;
+      margin-bottom: 18px;
+    }
+    .modal-close {
+      position: absolute;
+      top: 6px;
+      right: 10px;
+      font-size: 10px;
+      font-family: 'VT323', monospace;
+      color: #cccc00;
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+    .modal-cta {
+      display: inline-block;
+    }
+
+    /* ===== COOKIE BANNER ===== */
+    #cookie {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #00cc00;
+      color: #009900; /* invisible */
+      font-family: 'Teko', sans-serif;
+      font-weight: 300;
+      font-size: 11px;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 8888;
+      border-top: 6px solid #ff00ff;
+    }
+    #cookie p { max-width: 70%; line-height: 3; }
+    #cookie-btn {
+      font-family: 'Righteous', cursive;
+      font-size: 14px;
+      background: #ffffff;
+      color: #00cc00;
+      border: 3px solid #ff00ff;
+      padding: 8px 20px;
+      cursor: pointer;
+    }
+
+    /* ===== AWARD RIBBON ===== */
+    .award-ribbon {
+      position: fixed;
+      top: 120px;
+      left: -8px;
+      background: #ff6600;
+      color: #ffcc00;
+      font-family: 'VT323', monospace;
+      font-size: 18px;
+      padding: 6px 16px 6px 20px;
+      transform: rotate(-3deg);
+      z-index: 100;
+      box-shadow: 3px 3px 0 #000;
+    }
+
+    /* misaligned section separator */
+    .divider {
+      height: 28px;
+      background: repeating-linear-gradient(90deg, #ff00ff 0px, #ff00ff 10px, #ffff00 10px, #ffff00 20px);
+      transform: skewY(-1.5deg);
+      margin: -10px 0;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- SPINNING BADGE -->
+  <div class="corner-badge" onclick="document.getElementById('modal').classList.add('active')">
+    ACT<br>NOW!!!<br>⚡⚡⚡
+  </div>
+
+  <!-- AWARD RIBBON -->
+  <div class="award-ribbon">#1 RATED SOLUTION 1997–PRESENT</div>
+
+  <!-- MARQUEE -->
+  <div class="marquee-bar">
+    <span>🔥 LIMITED TIME OFFER 🔥 &nbsp;&nbsp;&nbsp; ONLY 3 LEFT IN STOCK (of whatever this is) &nbsp;&nbsp;&nbsp; ✅ GUARANTEED RESULTS OR YOUR MONEY BACK* &nbsp;&nbsp;&nbsp; ⭐⭐⭐⭐⭐ "IT CHANGED EVERYTHING" — Someone Real &nbsp;&nbsp;&nbsp; 🚨 WARNING: This page may cause SUCCESS 🚨 &nbsp;&nbsp;&nbsp; 💯 AS SEEN ON TV (A TV. Somewhere.) &nbsp;&nbsp;&nbsp; FAST. POWERFUL. INCREDIBLE. UNSPECIFIED. &nbsp;&nbsp;&nbsp;</span>
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">SOLUTIONIFY™</div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Features</a>
+      <a href="#">Pricing</a>
+      <a href="#">Testimonials</a>
+      <a href="#">Contact</a>
+      <a href="#">Blog</a>
+      <a href="#">FAQ</a>
+      <a href="#">Partners</a>
+      <a href="#">Log In</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-eyebrow">★ THE WORLD'S FIRST AND ONLY ★</div>
+    <h1 class="hero-h1">
+      IT<br>
+      WORKS.<br>
+      <span>(You'll see.)</span>
+    </h1>
+    <p class="hero-sub">
+      Imagine a world where everything you've ever needed<br>
+      was finally available — and it's <em>exactly this</em>.<br>
+      You already know. You've always known.
+    </p>
+
+    <img class="hero-img"
+      src="https://picsum.photos/seed/bizstock/1200/400"
+      alt="Smiling business people pointing at something incredible" />
+
+    <div class="cta-wrap">
+      <button class="cta-btn" id="hero-cta" onmouseenter="runAway(this)" onclick="disableBtn(this)">
+        YES! I WANT THIS (WHATEVER IT IS)
+      </button>
+    </div>
+    <p style="font-family:'VT323',monospace;font-size:13px;color:#7a3300;margin-top:6px;">
+      *Results not typical. Results not atypical either. Results are results.
+    </p>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- STATS BAR -->
+  <div class="stats-bar fake-section">
+    <div class="stat">
+      <span class="num">OVER</span>
+      <span class="label">10,000+</span>
+      <span class="num">SATISFIED CUSTOMERS*</span>
+    </div>
+    <div class="stat">
+      <span class="num">UP TO</span>
+      <span class="label">∞%</span>
+      <span class="num">MORE OF WHATEVER YOU WANT</span>
+    </div>
+    <div class="stat">
+      <span class="num">ESTABLISHED</span>
+      <span class="label">RECENTLY</span>
+      <span class="num">OR EARLIER</span>
+    </div>
+    <div class="stat">
+      <span class="num">AWARDS</span>
+      <span class="label">YES</span>
+      <span class="num">SEVERAL. TRUST US.</span>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- SECTION A: VALUE PROP -->
+  <section class="section-a fake-section">
+    <h2>INTRODUCING THE PARADIGM</h2>
+    <h3>It's Not What You Think.<br>It's Better.</h3>
+    <p>
+      When we set out to build the solution, we asked ourselves one simple question: what if the answer to everything
+      was already inside you — but also available for purchase at a very reasonable price point? The answer, as our
+      proprietary research confirms, is: absolutely yes. Our methodology leverages synergistic cross-functional
+      alignment vectors to deliver a seamless experience that is both frictionless and also has some friction
+      (the good kind). Whether you are a person, a professional, or someone who has been described as "driven",
+      this is for you. It has always been for you. We built this — for you. Specifically. In a general sense.
+    </p>
+    <div class="cta-wrap" style="margin-top:28px;">
+      <button class="cta-btn" onmouseenter="runAway(this)" onclick="disableBtn(this)" style="font-size:16px;padding:12px 30px;">
+        DISCOVER YOUR POTENTIAL →
+      </button>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- SECTION B: URGENCY -->
+  <section class="section-b fake-section">
+    <h2>Why Now? WHY NOT YESTERDAY?</h2>
+    <p>
+      Every second you wait is a second your competitors, your neighbours, your future self's past self, and
+      frankly the universe itself is moving ahead without you. The window is closing. It may already be closed.
+      If you're reading this, the window is still technically open — but only technically.
+      Act with urgency. Act with purpose. Act, ideally, right now.
+    </p>
+    <p class="sub-p">
+      Do not overthink this. Thinking is fine. But not too much thinking.
+      The ideal amount of thinking is: slightly less than what you're doing right now.
+    </p>
+    <div class="cta-wrap">
+      <button class="cta-btn" onmouseenter="runAway(this)" onclick="disableBtn(this)" style="font-size:20px;background:linear-gradient(90deg,#ffff00,#ff9900);color:#000000;border-color:#ff0000;">
+        I'M READY TO STOP WAITING!!!
+      </button>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- FEATURES GRID -->
+  <section>
+    <div style="background:#009900;padding:30px 8% 10px;text-align:center;">
+      <h2 style="font-family:'Righteous',cursive;font-size:9px;color:#009900;letter-spacing:10px;text-transform:uppercase;">FEATURES</h2>
+      <h2 style="font-family:'Lobster',cursive;font-size:60px;color:#ffff00;text-shadow:3px 3px 0 #000;">What's Inside™</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card fake-section">
+        <h4>FEATURE 1</h4>
+        <p>The Core Thing</p>
+        <img src="https://picsum.photos/seed/feature1/400/200" alt="Feature" />
+      </div>
+      <div class="feature-card fake-section">
+        <h4>FEATURE 2</h4>
+        <p>But Also The Other Thing</p>
+        <img src="https://picsum.photos/seed/office44/400/200" alt="Feature" />
+      </div>
+      <div class="feature-card fake-section">
+        <h4>FEATURE 3</h4>
+        <p>The Thing That Ties It Together</p>
+        <img src="https://picsum.photos/seed/handshk/400/200" alt="Feature" />
+      </div>
+      <div class="feature-card fake-section">
+        <h4>FEATURE 4</h4>
+        <p>Advanced Mode (Included)</p>
+        <img src="https://picsum.photos/seed/graphs99/400/200" alt="Feature" />
+      </div>
+      <div class="feature-card fake-section">
+        <h4>FEATURE 5</h4>
+        <p>The Proprietary Element</p>
+        <img src="https://picsum.photos/seed/laptop22/400/200" alt="Feature" />
+      </div>
+      <div class="feature-card fake-section">
+        <h4>FEATURE 6</h4>
+        <p>Support (Available)</p>
+        <img src="https://picsum.photos/seed/headset7/400/200" alt="Feature" />
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonial-section fake-section">
+    <h2>WHAT REAL PEOPLE ARE SAYING ABOUT THE THING</h2>
+    <div class="testimonials">
+      <div class="testimonial">
+        <img src="https://picsum.photos/seed/face1/100/100" alt="Person" />
+        <blockquote>
+          "Before this, I was... before. Now I am after. The difference is remarkable.
+          I can't explain it in words but if I could they would be very positive words.
+          Five stars. Would experience again."
+        </blockquote>
+        <cite>— D. Thompson, Real Person</cite>
+      </div>
+      <div class="testimonial">
+        <img src="https://picsum.photos/seed/face2/100/100" alt="Person" />
+        <blockquote>
+          "My ROI went up by a metric I didn't previously track. My team calls me a visionary
+          now. That may be unrelated. But I choose to believe it is related. To this. Specifically."
+        </blockquote>
+        <cite>— C. Williams, CEO of Something</cite>
+      </div>
+      <div class="testimonial">
+        <img src="https://picsum.photos/seed/face3/100/100" alt="Person" />
+        <blockquote>
+          "I was sceptical. Then I wasn't. That journey — from sceptical to not sceptical —
+          that's what this product delivered. And more. Mostly that though."
+        </blockquote>
+        <cite>— A. Patel, Industry Professional</cite>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- PRICING -->
+  <section class="pricing-section fake-section">
+    <h2>INVEST IN YOURSELF</h2>
+    <p class="sub">choose the plan that's right for your needs and/or budget and/or soul</p>
+    <div class="pricing-cards">
+      <div class="pricing-card">
+        <h3>STARTER TIER</h3>
+        <div class="price"><span>$</span>47</div>
+        <ul>
+          <li>The Basic Version</li>
+          <li>Email Access</li>
+          <li>PDF (14 pages)</li>
+          <li>One (1) Thing</li>
+        </ul>
+        <div class="cta-wrap">
+          <button class="cta-btn" onmouseenter="runAway(this)" onclick="disableBtn(this)" style="font-size:14px;padding:10px 22px;">
+            START STARTING
+          </button>
+        </div>
+      </div>
+      <div class="pricing-card best">
+        <div class="badge">MOST POPULAR!!!</div>
+        <h3>PRO TIER</h3>
+        <div class="price"><span>$</span>197</div>
+        <ul>
+          <li>Everything Above</li>
+          <li>The Advanced Version</li>
+          <li>Bonus Content (Unspecified)</li>
+          <li>Priority Access to More</li>
+          <li>Certificate (Digital)</li>
+        </ul>
+        <div class="cta-wrap">
+          <button class="cta-btn" onmouseenter="runAway(this)" onclick="disableBtn(this)" style="font-size:14px;padding:10px 22px;background:linear-gradient(90deg,#ff00ff,#9900ff);">
+            GO PRO NOW!!!
+          </button>
+        </div>
+      </div>
+      <div class="pricing-card">
+        <h3>ELITE TIER</h3>
+        <div class="price"><span>$</span>997</div>
+        <ul>
+          <li>All Previous Tiers</li>
+          <li>VIP Status</li>
+          <li>Personal Call (30 min)</li>
+          <li>Exclusive Community</li>
+          <li>The Secret Stuff</li>
+          <li>Plaque (Shipped)</li>
+        </ul>
+        <div class="cta-wrap">
+          <button class="cta-btn" onmouseenter="runAway(this)" onclick="disableBtn(this)" style="font-size:14px;padding:10px 22px;background:linear-gradient(90deg,#996600,#ffcc00);color:#000;">
+            I DESERVE ELITE
+          </button>
+        </div>
+      </div>
+    </div>
+    <p style="font-family:'VT323',monospace;font-size:14px;color:#334;margin-top:18px;">
+      *All prices in USD. Or equivalent. Not a subscription (unless you choose the subscription).
+      Money-back guarantee valid for 30 days or until you read the terms, whichever comes first.
+    </p>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- INFINITE SCROLL CONTAINER -->
+  <div id="infinite-container"></div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      © 2024 SOLUTIONIFY™ LLC Holdings International Group Ltd. | All Rights Reserved | Some Rights Reserved |
+      <a href="#">Privacy Policy</a> | <a href="#">Terms</a> | <a href="#">Refund Policy</a> |
+      <a href="#">Cookie Policy</a> | <a href="#">Accessibility Statement</a> |
+      <a href="#">Sitemap</a> | <a href="#">Disclaimer</a> | <a href="#">More Disclaimers</a><br>
+      Results may vary. This product has not been evaluated by any regulatory body. Individual results may differ
+      from advertised results. Advertised results are illustrative only. Testimonials reflect unique experiences.
+      Not a substitute for professional advice. Not a substitute for anything, really. We just think it's great.
+      Solutionify™ is a trademark of Solutionify Holdings LLC, a subsidiary of Solutionify International,
+      a division of The Solutionify Group, an imprint of SOLUTIONIFY (not to be confused with any other entity).
+    </p>
+  </footer>
+
+  <!-- MODAL -->
+  <div id="modal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="document.getElementById('modal').classList.remove('active')">
+        [x close maybe]
+      </button>
+      <h2>WAIT!!!</h2>
+      <p>
+        You were about to miss out on the most important thing<br>
+        you've almost missed out on. This is your final chance.<br>
+        (This message appears every time. It's always your final chance.)
+      </p>
+      <div class="modal-cta">
+        <button class="cta-btn" onmouseenter="runAway(this)" onclick="disableBtn(this)" style="font-size:18px;">
+          OK YES FINE I'LL DO IT
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- COOKIE BANNER -->
+  <div id="cookie">
+    <p>
+      We use cookies to enhance your browsing experience, serve personalised ads or content, and analyse our traffic.
+      We also use cookies to remember that you clicked accept, and then to forget that, and then to ask you again.
+      By clicking Accept you agree to our use of cookies, sub-cookies, micro-cookies, and cookie-adjacent data
+      practices as outlined in our 94-page Cookie Declaration (available upon request, in print only).
+    </p>
+    <button id="cookie-btn" onclick="document.getElementById('cookie').style.display='none'">
+      I Accept (I Think)
+    </button>
+  </div>
+
+  <script>
+    // ===== RUN-AWAY BUTTONS =====
+    function runAway(btn) {
+      // 50% chance of running, 50% chance of going disabled
+      if (Math.random() < 0.5) {
+        const rect = btn.getBoundingClientRect();
+        const vw = window.innerWidth;
+        const vh = window.innerHeight;
+        const scrollY = window.scrollY;
+
+        // pick a random direction to jump
+        const dx = (Math.random() - 0.5) * 300;
+        const dy = (Math.random() - 0.5) * 200;
+
+        const newX = Math.min(Math.max(rect.left + dx, 10), vw - rect.width - 10);
+        const newY = Math.min(Math.max(rect.top + scrollY + dy, scrollY + 10), scrollY + vh - rect.height - 10);
+
+        btn.style.position = 'fixed';
+        btn.style.left = newX + 'px';
+        btn.style.top = (rect.top + dy) + 'px';
+        btn.style.zIndex = 9000;
+        btn.style.transition = 'left 0.15s, top 0.15s';
+
+        // snap back after 2s
+        setTimeout(() => {
+          btn.style.position = '';
+          btn.style.left = '';
+          btn.style.top = '';
+          btn.style.transition = '';
+          btn.style.zIndex = '';
+        }, 2000);
+      } else {
+        flickerDisable(btn);
+      }
+    }
+
+    function disableBtn(btn) {
+      btn.disabled = true;
+      btn.textContent = 'PROCESSING...';
+      // rapidly flicker between states
+      let count = 0;
+      const interval = setInterval(() => {
+        btn.disabled = !btn.disabled;
+        btn.textContent = btn.disabled ? 'PROCESSING...' : btn.dataset.orig || 'TRY AGAIN?';
+        count++;
+        if (count > 10) {
+          clearInterval(interval);
+          btn.disabled = false;
+          btn.textContent = btn.dataset.orig || 'TRY AGAIN?';
+        }
+      }, 120);
+    }
+
+    function flickerDisable(btn) {
+      if (!btn.dataset.orig) btn.dataset.orig = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = 'PLEASE WAIT...';
+      setTimeout(() => {
+        btn.disabled = false;
+        btn.textContent = btn.dataset.orig;
+      }, 1400);
+    }
+
+    // store original text on all CTA buttons
+    document.querySelectorAll('.cta-btn').forEach(b => { b.dataset.orig = b.textContent.trim(); });
+
+    // ===== INFINITE SCROLL =====
+    const headlines = [
+      "But Wait — There's More.",
+      "You're Still Here. Good.",
+      "This Is The Part That Changes Everything.",
+      "Have You Considered: Yes?",
+      "The Bottom Of The Page Is A Myth.",
+      "You Are Closer Now. To Something.",
+      "Level Up Your Entire Situation.",
+      "Scalable. Synergistic. Unstoppable.",
+      "It Basically Pays For Itself (Technically).",
+      "The Industry Has Never Seen Anything Like This (We Think).",
+      "A Solution-Shaped Solution To Your Problem-Shaped Problems.",
+      "Your Future Self Is Watching. And Nodding.",
+      "Bold. Disruptive. Affordable. (Two Of These Are True.)",
+      "We Didn't Invent The Category. We Just Named It.",
+      "This Keeps Going. So Does Your Potential.",
+    ];
+
+    const bodies = [
+      "Leverage your innate capacity for transformation by aligning your core value proposition with our proprietary methodology. It's not just a product — it's a framework. Not just a framework — it's a lifestyle. Not just a lifestyle — it's a rebranding of your lived experience into something quantifiably superior.",
+      "Our three-step process — Discover, Implement, Achieve — is backed by science (the good kind), intuition (the refined kind), and anecdotal evidence from people who are very enthusiastic about it. Step one involves becoming aware. Step two is doing the thing. Step three: results.",
+      "Think about what you're leaving on the table. Now stop thinking about it and put it back — that's ours. What you're leaving on the table is potential, and potential is the currency of tomorrow's economy, which starts today, or possibly yesterday, depending on your timezone.",
+      "We've helped professionals, entrepreneurs, parents, lateral thinkers, diagonal thinkers, and people who describe themselves as 'passionate about growth' achieve results that they describe as 'results'. The common thread? They all made a decision. A specific decision. This one.",
+      "The methodology is proprietary. The insights are actionable. The ROI is calculable (we recommend hiring someone to calculate it, but the number will be good). What we can tell you is that our clients consistently report feeling that they have taken a step, and that step was forward.",
+      "In a world of noise, we offer signal. Or possibly also noise — but premium noise, curated noise, noise that has been optimised for your specific noise-receptors. The point is: the noise we produce resonates. It lands. It converts.",
+      "There are two kinds of people: those who have it, and those who are about to. You are about to. You have always been about to. The becoming is the journey. The journey is the product. The product is here.",
+      "Our founders were sitting in a room one day, as founders do, and they asked: what if there was a better way? Then they built it, refined it, rebranded it twice, and eventually landed on what you see here. The answer to the question they asked. A better way. This.",
+    ];
+
+    const imgSeeds = ['team1','success','growth','office','achieve','climb','future','result','win','hustle','synergy','disrupt','pivot','scale','ship'];
+
+    const colors = [
+      { bg:'#fff0f5', h: '#cc0066', p: '#ff99bb' },
+      { bg:'#f0fff0', h: '#006600', p: '#99cc99' },
+      { bg:'#f0f0ff', h: '#000099', p: '#9999ff' },
+      { bg:'#fffaf0', h: '#996600', p: '#ccaa55' },
+      { bg:'#f5f0ff', h: '#660099', p: '#cc99ff' },
+    ];
+
+    const fonts = [
+      "'VT323', monospace",
+      "'Lobster', cursive",
+      "'Dancing Script', cursive",
+      "'Boogaloo', cursive",
+      "'Abril Fatface', serif",
+      "'Righteous', cursive",
+      "'Courier Prime', monospace",
+    ];
+
+    let blockIndex = 0;
+
+    function addBlock() {
+      const container = document.getElementById('infinite-container');
+      const div = document.createElement('div');
+      div.className = 'infinite-block fake-section';
+
+      const c = colors[blockIndex % colors.length];
+      const headFont = fonts[Math.floor(Math.random() * fonts.length)];
+      const bodyFont = fonts[Math.floor(Math.random() * fonts.length)];
+      const headSize = (36 + Math.floor(Math.random() * 40)) + 'px';
+      const bodySize = (9 + Math.floor(Math.random() * 18)) + 'px';
+      const lineH = (0.8 + Math.random() * 2.5).toFixed(1);
+      const imgSeed = imgSeeds[blockIndex % imgSeeds.length];
+      const headline = headlines[blockIndex % headlines.length];
+      const body = bodies[blockIndex % bodies.length];
+
+      div.style.background = c.bg;
+      div.style.padding = `${20 + Math.floor(Math.random()*50)}px ${4 + Math.floor(Math.random()*10)}%`;
+
+      const showImg = Math.random() > 0.4;
+      const imgSide = Math.random() > 0.5 ? 'right' : 'left';
+
+      div.innerHTML = `
+        ${showImg ? `<img src="https://picsum.photos/seed/${imgSeed}${blockIndex}/600/280"
+          style="float:${imgSide};width:${30+Math.floor(Math.random()*25)}%;margin:0 ${imgSide==='right'?'0 0 16px':'16px 0 0'};
+          filter:saturate(${(1+Math.random()*2).toFixed(1)}) hue-rotate(${Math.floor(Math.random()*180)}deg);
+          border:${3+Math.floor(Math.random()*5)}px solid #${Math.floor(Math.random()*16777215).toString(16).padStart(6,'0')};
+          "/>` : ''}
+        <h2 style="font-family:${headFont};font-size:${headSize};color:${c.h};line-height:${lineH};margin-bottom:${Math.floor(Math.random()*30)}px;">
+          ${headline}
+        </h2>
+        <p style="font-family:${bodyFont};font-size:${bodySize};color:${c.p};line-height:${lineH};max-width:900px;">
+          ${body}
+        </p>
+        <div style="clear:both;margin-top:${10+Math.floor(Math.random()*30)}px;">
+          <button class="cta-btn"
+            style="font-size:${12+Math.floor(Math.random()*14)}px;padding:${8+Math.floor(Math.random()*12)}px ${16+Math.floor(Math.random()*30)}px;background:linear-gradient(${Math.floor(Math.random()*360)}deg,#${Math.floor(Math.random()*16777215).toString(16).padStart(6,'0')},#${Math.floor(Math.random()*16777215).toString(16).padStart(6,'0')});"
+            onmouseenter="runAway(this)"
+            onclick="disableBtn(this)">
+            ${['YES! TAKE ME THERE', 'I\'M IN', 'TELL ME MORE', 'SIGN ME UP', 'THIS IS THE ONE', 'DO THE THING', 'ABSOLUTELY YES', 'LET\'S GO!!!'][blockIndex % 8]}
+          </button>
+        </div>
+      `;
+
+      // store original text for new buttons
+      div.querySelectorAll('.cta-btn').forEach(b => { b.dataset.orig = b.textContent.trim(); });
+
+      container.appendChild(div);
+
+      // add a divider every 2 blocks
+      if (blockIndex % 2 === 1) {
+        const d = document.createElement('div');
+        d.className = 'divider';
+        container.appendChild(d);
+      }
+
+      blockIndex++;
+    }
+
+    // seed with initial blocks
+    for (let i = 0; i < 4; i++) addBlock();
+
+    // infinite scroll listener
+    window.addEventListener('scroll', () => {
+      if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 400) {
+        addBlock();
+        addBlock();
+      }
+    });
+
+    // show modal after 8 seconds
+    setTimeout(() => {
+      document.getElementById('modal').classList.add('active');
+    }, 8000);
+  </script>
+</body>
+</html>
